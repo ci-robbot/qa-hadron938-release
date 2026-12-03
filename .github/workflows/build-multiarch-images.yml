@@ -9,4 +9,5 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - run: exit 1
       - run: echo "build ${GITHUB_SHA} ref ${GITHUB_REF}"
