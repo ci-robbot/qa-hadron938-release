@@ -1,0 +1,12 @@
+name: Build main and release images
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "build ${GITHUB_SHA} ref ${GITHUB_REF}"
